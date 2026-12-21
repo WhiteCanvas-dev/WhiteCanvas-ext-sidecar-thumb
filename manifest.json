@@ -1,0 +1,34 @@
+{
+  "id": "sidecar-thumb",
+  "name": "Sidecar Thumbnail",
+  "nameKey": "sidecarThumb.manifest.name",
+  "description": "動画と同じ名前の画像（movie.mp4 に対する movie.jpg など）を、その動画のサムネイルに使います。",
+  "descriptionKey": "sidecarThumb.manifest.description",
+  "author": "WhiteCanvas Dev",
+  "version": "0.1.0",
+  "minAppVersion": "0.1.0",
+  "type": "plugin",
+  "permissions": ["media:read", "thumb:write"],
+  "entry": "plugins/main.js",
+  "hooks": ["settings-changed"],
+  "locales": { "ja": "locales/ja.json", "en": "locales/en.json" },
+  "settings": {
+    "suffixes": {
+      "type": "string",
+      "label": "名前のあとに付く形（カンマ区切り）",
+      "labelKey": "sidecarThumb.settings.suffixes.label",
+      "description": "movie.mp4 に対して movie-poster.jpg のように、動画の名前のあとに付く文字。同じ名前の画像（movie.jpg）が無いときに、書いた順に探します。空にすると同じ名前の画像だけを使います。",
+      "descriptionKey": "sidecarThumb.settings.suffixes.description",
+      "default": "-poster, -thumb"
+    },
+    "folder_names": {
+      "type": "string",
+      "label": "フォルダの画像の名前（カンマ区切り）",
+      "labelKey": "sidecarThumb.settings.folder_names.label",
+      "description": "poster, folder のように書くと、動画ごとの画像が無いときに、同じフォルダの poster.jpg・folder.jpg を使います（拡張子は書きません）。そのフォルダの動画がすべて同じ絵になるので、1 フォルダに 1 作品の置き方に向いています。",
+      "descriptionKey": "sidecarThumb.settings.folder_names.description",
+      "default": ""
+    }
+  },
+  "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"5\" width=\"13\" height=\"11\" rx=\"1.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M8 9v3l3-1.5z\" fill=\"currentColor\"/><path d=\"M8 19h11.5a1.5 1.5 0 0 0 1.5-1.5V9\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\"/></svg>"
+}

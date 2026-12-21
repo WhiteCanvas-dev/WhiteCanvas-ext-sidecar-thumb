@@ -1,0 +1,8 @@
+{
+  "sidecarThumb.manifest.name": "Sidecar Thumbnail",
+  "sidecarThumb.manifest.description": "動画と同じ名前の画像（movie.mp4 に対する movie.jpg など）を、その動画のサムネイルに使います。",
+  "sidecarThumb.settings.suffixes.label": "名前のあとに付く形（カンマ区切り）",
+  "sidecarThumb.settings.suffixes.description": "movie.mp4 に対して movie-poster.jpg のように、動画の名前のあとに付く文字。同じ名前の画像（movie.jpg）が無いときに、書いた順に探します。空にすると同じ名前の画像だけを使います。",
+  "sidecarThumb.settings.folder_names.label": "フォルダの画像の名前（カンマ区切り）",
+  "sidecarThumb.settings.folder_names.description": "poster, folder のように書くと、動画ごとの画像が無いときに、同じフォルダの poster.jpg・folder.jpg を使います（拡張子は書きません）。そのフォルダの動画がすべて同じ絵になるので、1 フォルダに 1 作品の置き方に向いています。"
+}

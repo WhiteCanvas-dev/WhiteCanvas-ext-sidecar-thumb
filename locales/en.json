@@ -1,0 +1,8 @@
+{
+  "sidecarThumb.manifest.name": "Sidecar Thumbnail",
+  "sidecarThumb.manifest.description": "Uses an image with the same name as a video (movie.jpg for movie.mp4) as that video's thumbnail.",
+  "sidecarThumb.settings.suffixes.label": "Suffixes after the name (comma-separated)",
+  "sidecarThumb.settings.suffixes.description": "Text that follows the video's name, as in movie-poster.jpg for movie.mp4. Tried in the order written when there is no image with the same name (movie.jpg). Leave blank to use only images with the same name.",
+  "sidecarThumb.settings.folder_names.label": "Folder image names (comma-separated)",
+  "sidecarThumb.settings.folder_names.description": "Write names such as poster, folder to use poster.jpg or folder.jpg in the same folder when a video has no image of its own (do not write the extension). Every video in that folder gets the same picture, so this suits one title per folder."
+}
